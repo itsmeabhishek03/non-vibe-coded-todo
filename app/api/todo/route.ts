@@ -12,8 +12,8 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({message: "Description and status are required"}, {status: 400})
   }
   const todo = await Todo.create({
-    desc: desc,
-    status: status
+    desc: desc.toLowerCase(),
+    status: status.toLowerCase()
   })
 
   return NextResponse.json({

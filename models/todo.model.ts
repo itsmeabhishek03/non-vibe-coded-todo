@@ -9,7 +9,7 @@ const TodoSchema = new Schema({
         required: true
     },
     status: {
-        enum: ["pending", "completed"],
+        enum: ["pending", "in progress", "completed"],
         type: String,
         default: "pending"
     }
